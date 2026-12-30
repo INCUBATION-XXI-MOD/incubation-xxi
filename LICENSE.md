@@ -2,7 +2,8 @@
 
 ## Code, scripts and documents: MIT
 
-Everything in this repository except the parts named in the next two sections and the font
+Everything in this repository except the parts named in the next two sections (this includes the
+screenshots) and the font
 (see "Third-party font").
 
 Copyright (c) 2026 n0madic (the Godot remake; original text in `IncubationRemake-master/LICENSE`)
@@ -33,6 +34,9 @@ may not be protected by copyright at all. If you reuse them, credit "Incubation 
 that they are AI-generated. The service terms named in `CREDITS_AND_LICENSES.md` also apply.
 
 ## Explicitly excluded
+
+The screenshots in `docs/images/` are here only to show the project. They are under neither
+licence, because they show missions and scenes based on the 1997 game.
 
 Neither licence covers the original 1997 game or anything belonging to its owners: the names
 *Incubation*, *Battle Isle* and *Blue Byte*, logos, trademarks, characters, world, story,

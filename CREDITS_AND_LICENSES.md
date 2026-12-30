@@ -32,3 +32,9 @@ According to a search excerpt of Higgsfield's help page (2026-12-30), the servic
 ownership of generations, allows commercial use, and forbids using outputs to train other AI
 models. We did not open the full legal text. Check the current terms before you reuse the
 videos.
+
+## Screenshots
+The pictures in `docs/images/` were taken in the full test build in December 2026. The banner is
+one of them with a title added. They show graphics that are not in this repository as files, and
+**some of those graphics are AI-generated or AI-upscaled** (for example portraits, the menu
+picture and textures). The missions and map layouts come from the 1997 game.

@@ -24,6 +24,7 @@ UP = "upstream: n0madic/IncubationRemake (MIT), possibly with XXI changes (MIT)"
 XXI = "XXI addition (MIT)"
 DOC = "written for this repository (MIT)"
 VIDEO = "AI: Higgsfield (Nano Banana 3, Happy Wan) from XXI renders and text only (CC BY 4.0)"
+IMAGE = "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)"
 
 SCRIPTS = """godot_hd_sync.py xxi_build_packs.py xxi_chain.py xxi_convert_companions.py
 xxi_convert_maps.py xxi_convert_units.py xxi_convert_world.py xxi_convert_maps.gd
@@ -83,12 +84,15 @@ def main() -> int:
             add(path, f"{videos}/{path.name}", VIDEO)
     for path in sorted((HERE / "github").glob("*.md")):
         add(path, path.name, DOC)
+    for path in sorted((HERE / "github/images").glob("*.jpg")):
+        add(path, f"docs/images/{path.name}", IMAGE)
     add(pathlib.Path(__file__).resolve(), f"{BUILD}/release_public/build_github.py", XXI)
 
     gone = [r for r, (p, _) in plan.items() if not p.is_file()]
     bad = [r for r in plan
            if BANNED & set(pathlib.PurePosixPath(r).parts[:-1])
-           or pathlib.PurePosixPath(r).suffix.lower() in BAD_SUFFIX]
+           or (pathlib.PurePosixPath(r).suffix.lower() in BAD_SUFFIX
+               and plan[r][1] != IMAGE)]
     count = sum(r.endswith(".ogv") for r in plan)
     print("upstream files not found locally:", missing)
     if gone or bad or count != 12:

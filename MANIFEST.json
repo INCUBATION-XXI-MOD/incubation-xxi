@@ -2,8 +2,8 @@
  "files": {
   "CREDITS_AND_LICENSES.md": {
    "provenance": "written for this repository (MIT)",
-   "size": 2124,
-   "sha256": "3e68ae326267460d0ab4a45b4528074d68bec53292239e9cc5b5e2e74513f6b9"
+   "size": 2503,
+   "sha256": "eb7dd69089602c0f16024e785f26605c5b8989753b737b859356ce6c60165c11"
   },
   "IncubationRemake-master/.gitignore": {
    "provenance": "upstream: n0madic/IncubationRemake (MIT), possibly with XXI changes (MIT)",
@@ -4612,8 +4612,8 @@
   },
   "LICENSE.md": {
    "provenance": "written for this repository (MIT)",
-   "size": 2350,
-   "sha256": "f9c662b54bc74f5f2f571a0512081c1a7ebc28517ae07881ee05625d275aa383"
+   "size": 2546,
+   "sha256": "3530ea5b1d85115b5ab9fb829cd03c8c34fa15dfde6d9237a0c036dbdb0760c1"
   },
   "MODDING.md": {
    "provenance": "written for this repository (MIT)",
@@ -4627,8 +4627,8 @@
   },
   "README.md": {
    "provenance": "written for this repository (MIT)",
-   "size": 2414,
-   "sha256": "ed141468d76bd4617e5f4f8371430c45dc3b4faf07d0d3a34ff455487fb0cfbb"
+   "size": 5873,
+   "sha256": "c377eab7b2695f1238bdad1a6bbea620b09deb228888e2524fe258991a3a1e48"
   },
   "REPORT_FOR_CONTINUATOR.md": {
    "provenance": "written for this repository (MIT)",
@@ -4672,8 +4672,8 @@
   },
   "XXI_Century_Mod_Build/release_public/build_github.py": {
    "provenance": "XXI addition (MIT)",
-   "size": 5193,
-   "sha256": "d311362b26142f0002933f4677a8f2653599fe875c538bc375f293060465dff5"
+   "size": 5443,
+   "sha256": "54b4f615858cef3fc7686065653c8e41af47ad003b048dc891863acc0db304f2"
   },
   "XXI_Century_Mod_Build/texture_xxi.py": {
    "provenance": "XXI addition (MIT)",
@@ -4904,6 +4904,41 @@
    "provenance": "XXI addition (MIT)",
    "size": 1348,
    "sha256": "d1b9a7a6bda396c9fdd76a26ec80411b63e76074b0611d1fa90a90868a69ccf0"
+  },
+  "docs/images/aliens-in-rain.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 240210,
+   "sha256": "6682ff2c5b1e6fb15db907f496d0c5432e48e3dcbed21421735a7e7b35113780"
+  },
+  "docs/images/banner.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 158427,
+   "sha256": "021ba82c2e21cf0fd8256659d3f7423392ce5cb837477b9a2a5f7e5f7dc322ff"
+  },
+  "docs/images/bunker.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 262616,
+   "sha256": "3c1748c0ea2b8a955909be14665429e0f9c3f615ccea67c66610f84be2f74013"
+  },
+  "docs/images/main-menu.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 211472,
+   "sha256": "6c9fdd6f7a2a3a9d948bb7e11293763ca8cc229bf0a5e258e08664af5ed246df"
+  },
+  "docs/images/rain-roof.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 247975,
+   "sha256": "0fbcc77796b8b64f59c2bde0a810a6066e428464b3a90bed3c16326af2d70080"
+  },
+  "docs/images/red-hall.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 250269,
+   "sha256": "1d4b50bb57dc0f5058d7d90f29601ae82dd8efb397ae3821bd4d6aa570e3c728"
+  },
+  "docs/images/snow-squad.jpg": {
+   "provenance": "screenshot of the full test build, contains AI graphics (see LICENSE.md, not MIT)",
+   "size": 279915,
+   "sha256": "8259d902c287d84cbe663f6e83b93db9f47d729632ed01ae7584915ce899d5bb"
   }
  }
 }
