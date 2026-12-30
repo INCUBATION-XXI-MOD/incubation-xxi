@@ -1,0 +1,28 @@
+{
+ "schema": "xxi.world/1",
+ "world": "G00B",
+ "name": "G00B wet night (s248, not installed)",
+ "pack_suffix": "_g00b_248",
+ "props_kit": "g00b_noprops",
+ "note": "s248 G00B: _C_159 and _C_160 (Mokra noc wet night: deck over the flat band / south field, every 1997 prop / wall / building stays, free key pylon, wet streaked overlay on LEVEL07 and L012/L001 faces, rain). New missions on top of the installed G00 pack (_C_167, _C_158 stay). props_kit is a placeholder: no props. See qa/sprint248/NOTES.md.",
+ "missions": [
+  {
+   "id": "_C_159",
+   "pack": "qa/sprint248/pack/p159w10h",
+   "evidence": "s248 blind critic round 2 (art-critic sonnet, board248_G00r2_159.jpg): new 5.8 / 5.8 / 5.8 (start / p1 / p2) vs today 4.8 / 5.2 / 5.2; lum start 45.7 group 47.6 p1 46.4 p2 46.2 vs today 54.9 / 48.1 / 64.2 / 64.8",
+   "pins": {
+    "pack_tree": "e9e8e8b954e78a21d1c7d076f9fe3272cf35146c",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_160",
+   "pack": "qa/sprint248/pack/p160w9b",
+   "evidence": "s248 blind critic round 2 (board248_G00r2_160.jpg): new 5.6 / 5.7 / 5.6 vs today 4.8 / 5.0 / 5.0; lum start 43.7 group 44.5 p1 43.8 p2 43.9 vs today 53.9 / 48.2 / 65.1 / 65.1",
+   "pins": {
+    "pack_tree": "c68edf10ccffe70fb24be359546c51eb7aa95cb8",
+    "props_tree": null
+   }
+  }
+ ]
+}

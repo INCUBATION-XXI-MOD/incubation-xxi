@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# converted 1997 data must never be committed
+caches/
+*.sav

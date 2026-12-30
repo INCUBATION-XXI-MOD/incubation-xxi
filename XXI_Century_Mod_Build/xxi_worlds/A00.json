@@ -1,0 +1,109 @@
+{
+ "schema": "xxi.world/1",
+ "world": "A00",
+ "name": "SZRON",
+ "pack_suffix": "_a00_186",
+ "props_kit": "szron_a00",
+ "note": "SZRON, 10 missions; _C_180 is the epilogue, not a mission. Picks = owner board qa/sprint184/board184_A00_all.jpg; light pack A (p178r2 family)",
+ "missions": [
+  {
+   "id": "_C_100",
+   "pack": "qa/sprint180/_C_100/pack/sl100",
+   "props": "qa/sprint183/tmp/e100",
+   "evidence": "s181 dressing + s183 snow; critic 6 game (qa/sprint183/NOTES.md)",
+   "pins": {
+    "pack_tree": "7f5c5072ebdb8c8d27c89d23b66f3a98f5a0a746",
+    "props_tree": "307a95dd77af9067ded17b764034678687f6e35f"
+   }
+  },
+  {
+   "id": "_C_101",
+   "pack": "qa/sprint180/_C_101/pack/sl101",
+   "props": "qa/sprint183/tmp/e101",
+   "evidence": "s181 dressing + s183 snow; critic 6 game",
+   "pins": {
+    "pack_tree": "0bb7dd1f6b53fed6138a8cff3f3cf1e9d2caf6ff",
+    "props_tree": "2e4d070060a6f57a8cc83849f44bce1a45f7b404"
+   }
+  },
+  {
+   "id": "_C_129",
+   "pack": "qa/sprint182/_C_129/pack/sl129",
+   "props": "qa/sprint183/tmp/e129",
+   "evidence": "s183 pack; critic 6/5",
+   "pins": {
+    "pack_tree": "9a08207a59652a7529e0bbda3cc20ef05dd5eb77",
+    "props_tree": "f2cf8877806c40f56889c0fdf924e2f189c4ec8f"
+   }
+  },
+  {
+   "id": "_C_130",
+   "pack": "qa/sprint182/_C_130/pack/sl130",
+   "props": "qa/sprint183/tmp/e130",
+   "evidence": "s183 pack; critic 6/5",
+   "pins": {
+    "pack_tree": "ca55e7bac57a6cd55445b43fff5f315ce97c77e9",
+    "props_tree": "b603cca4c5729f5f7651475c2a3a614b287d44b4"
+   }
+  },
+  {
+   "id": "_C_140",
+   "pack": "qa/sprint182/_C_140/pack/tl140b",
+   "props": "qa/sprint184/tmp/f140",
+   "evidence": "s184 lanes + floor kit + pale fill light; critic 6/6/6 (qa/sprint184/NOTES.md)",
+   "pins": {
+    "pack_tree": "4d9e59f4963798b082bc09d71065f187fb51a5d7",
+    "props_tree": "73085f9b9b956b1f0049161f3c30e2de7c089229"
+   }
+  },
+  {
+   "id": "_C_141",
+   "pack": "qa/sprint182/_C_141/pack/sl141",
+   "props": "qa/sprint183/tmp/e141",
+   "evidence": "s183 pack; critic 6/6",
+   "pins": {
+    "pack_tree": "ddf80d1f7a646df53d343ced6af1615433cb80e9",
+    "props_tree": "b18711f1352e2bfe87d02ee1bd291c710f6708d5"
+   }
+  },
+  {
+   "id": "_C_142",
+   "pack": "qa/sprint182/_C_142/pack/tl142",
+   "props": "qa/sprint184/tmp/f142",
+   "evidence": "s184 lanes + floor kit; critic 6/6/5",
+   "pins": {
+    "pack_tree": "fe4469eb0ee921835a0a9d1e9efddec88574ec4a",
+    "props_tree": "156db3796334d2fe8f1b937903da32ade093e480"
+   }
+  },
+  {
+   "id": "_C_147",
+   "pack": "qa/sprint178/pack/p178r2",
+   "evidence": "s178 light pack A (p178r2); critic 6.25 game; no props",
+   "pins": {
+    "pack_tree": "191a73ee619dd57f8a216de223de36d8a28f5874",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_148",
+   "pack": "qa/sprint182/_C_148/pack/sl148",
+   "props": "qa/sprint183/tmp/e148",
+   "evidence": "s183 pack; critic 6/5",
+   "pins": {
+    "pack_tree": "027b6f29990b1b5e7f32957d768d414c52119b8e",
+    "props_tree": "b8309f7e11966730376dbe591189c1ddb8a0324e"
+   }
+  },
+  {
+   "id": "_C_149",
+   "pack": "qa/sprint182/_C_149/pack/sl149",
+   "props": "qa/sprint183/tmp/e149",
+   "evidence": "s183 pack; critic 6/6",
+   "pins": {
+    "pack_tree": "ac7e004a75733c82acc893dc957a493d87040ff7",
+    "props_tree": "643f3f3e0b799cdb4c94e9bab5366230c173ca0c"
+   }
+  }
+ ]
+}

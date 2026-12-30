@@ -1,0 +1,29 @@
+{
+ "schema": "xxi.world/1",
+ "world": "E00N5",
+ "name": "E00N5 yard look (s259, not installed): 126 + 110",
+ "pack_suffix": "_e00n5_259",
+ "props_kit": "e00n5_yard",
+ "note": "s259 E00 yard route (PICKS E00 r2 A): wet-night chain pack + accent colour per mission + dashed yellow lanes + warm/accent floor pools + s257 kit islands (126 only: 3 islands on 1997 obstacle cells, on_object/hide_original). 110 is accent-only (amber, key lane, no islands). 126 is ALSO in E00N1 (older s250 look): install only one of the two. 119/131/103 stayed below the bar.",
+ "missions": [
+  {
+   "id": "_C_126",
+   "pack": "qa/sprint259/pack/p126yd",
+   "props": "qa/sprint259/props/p126yd",
+   "evidence": "s259 round 2 blind critic (art-critic sonnet, qa/sprint259/critic/b2_126.jpg): new 6.0/6.0/6.0 vs today 4.5/4.5/5.0; round 1 (b1) new 6.0/6.0/5.5 vs 5.0/5.0/5.0; lum start 44.8 group 46.8 p1 45.5 p2 45.1 vs today 49.8/47.0/52.3/51.2 (all OK); cyan accent",
+   "pins": {
+    "pack_tree": "1717e5f8ff9e11afe511d21dcb967b75063360ca",
+    "props_tree": "4ef577d020c964b595228da181d4fc706120e779"
+   }
+  },
+  {
+   "id": "_C_110",
+   "pack": "qa/sprint259/pack/p110yd",
+   "evidence": "s259 round 2 blind critic reads: new 5.5/6.0/5.5 vs today 4.0/4.5/4.0 (b2_110.jpg) and 6.0/6.5/5.5 vs 4.5/6.0/6.0 (b3_110.jpg, p2 lost); lum start 40.8 group 42.1 p1 43.1 p2 41.7 vs today 42.6/41.9/46.7/43.7 (group +0.2); amber accent, no islands",
+   "pins": {
+    "pack_tree": "e955370deeac381409c5826db3967c889652060a",
+    "props_tree": null
+   }
+  }
+ ]
+}

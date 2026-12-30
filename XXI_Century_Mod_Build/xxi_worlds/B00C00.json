@@ -1,0 +1,37 @@
+{
+ "schema": "xxi.world/1",
+ "world": "B00C00",
+ "name": "B00 cold steel wet night + C00 warm dust pilots + _C_133 (s252, not installed)",
+ "pack_suffix": "_b00c00_252",
+ "props_kit": "b00c00_noprops",
+ "note": "s252: _C_105 (B00: 1997 consoles and panels stay, wet deck over the hall, unit key pool, rain) and _C_132 (C00: warm key spot, steel rim spot, dust cone, lane decals) and _C_133 (C00: key spot lifted onto the raised deck y 3.7, steel rim spot, dust cone, work lamps; pack c00pack252.py with c00cfg252r.json). props_kit is a placeholder. Copy this file to xxi_worlds/B00C00.json, run `python xxi_world_install.py pin --world B00C00`, then install in the 07:57 window. See qa/sprint252/NOTES.md.",
+ "missions": [
+  {
+   "id": "_C_105",
+   "pack": "qa/sprint300/pack/p105i",
+   "evidence": "s252 blind critic R2 (CRITIC_R2 in NOTES.md): new 5.8 vs today 5.0 (R1 5.6 vs 4.8); lum start 33.5 group 36.3 p1 29.5 p2 30.4 vs today 30.4 31.4 30.7 30.9; p105h = p105g with the deck cut around the L024 hazard pad (cells 19..21 x 9..11), hash 7/7 EQUAL, flags-off 0 px (qa/sprint252/c105fix, Modal)",
+   "pins": {
+    "pack_tree": "10e68b1be010e8812fbc71c8ddb824c5d5bfe41f",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_132",
+   "pack": "qa/sprint252/final/p132o",
+   "evidence": "s252 blind critic R2: new 5.5 vs today 4.6 (R1 5.2 vs 4.8); lum start 27.0 group 24.5 p1 30.2 p2 32.7 vs today 22.5 20.4 28.6 29.9",
+   "pins": {
+    "pack_tree": "1f4ceccb1efe8efe31a15d16cc47328fbe97a894",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_133",
+   "pack": "qa/sprint252/final/p133r",
+   "evidence": "s252 blind critic (art-critic, board critic2/c133.jpg): new 5.5 vs today 4.5; lum start 41.1 group 45.4 p1 40.7 p2 40.4 vs today 38.1 41.2 37.8 38.1 (mean +3.1, black share 8/12/6/5 % vs 11/16/8/5 %)",
+   "pins": {
+    "pack_tree": "82dd72caa672c4cc13f7d07bde34ad1aef88b68e",
+    "props_tree": null
+   }
+  }
+ ]
+}

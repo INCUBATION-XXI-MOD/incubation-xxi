@@ -1,0 +1,19 @@
+{
+ "schema": "xxi.world/1",
+ "world": "G00C",
+ "name": "G00C foundry second pass (s255, not installed)",
+ "pack_suffix": "_g00c_255",
+ "props_kit": "g00c_noprops",
+ "note": "s255 second pass of G00: _C_166 with the stripe wall broken up (wall255.gdshader: blotch mask, top fall-off, rust), lit pylon shaft and head, two cyan slit bands, wall overlay alpha dark_k 0.28. _C_159 and _C_160 stay on HOLD: after one fix pass they still lose the blind A/B to the installed look (5.15 vs 5.65, 4.9 vs 5.25). props_kit is a placeholder: no props.",
+ "missions": [
+  {
+   "id": "_C_166",
+   "pack": "qa/sprint255g/pack/p166z",
+   "evidence": "s255 blind critic (art-critic, qa/sprint255g/critic/g166.jpg, CRITIC_G.md): new 5.4 / 5.6 / 5.5 (mean 5.5) vs today 3.8 / 5.2 / 4.6 (4.5); lum start 38.6 group 53.1 p1 50.5 p2 45.6 vs today 38.1 / 67.1 / 67.8 / 64.0",
+   "pins": {
+    "pack_tree": "45af47dbacf42e684866578cef85abfbd6a8dae6",
+    "props_tree": null
+   }
+  }
+ ]
+}

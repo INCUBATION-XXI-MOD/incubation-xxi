@@ -1,0 +1,19 @@
+{
+ "schema": "xxi.world/1",
+ "world": "F00",
+ "name": "F00 (DRAFT, not installed)",
+ "pack_suffix": "_f00_189",
+ "props_kit": "f00_noprops",
+ "note": "DRAFT s189: only _C_123 (F00 missions 23-25; _C_122 and _C_124 deferred to the January second pass). _C_143/144/145/153 are already installed in the scenery layer (s152/s157), not repeated here. Pins are of the pack as of the draft; re-pin after review. props_kit is a placeholder: F00 has no props kit (missions carry no \"props\" entry); the installer must be checked for that case before an install.",
+ "missions": [
+  {
+   "id": "_C_123",
+   "pack": "qa/sprint189/pack/p123w8bL",
+   "evidence": "s189 Mokra noc scenery pack (L plateau, w8b); blind critic r1 game 7 / close 7 (today 5); lum <= today on start/group/p1/p2",
+   "pins": {
+    "pack_tree": "e511c74e903b62523d0d7d4420c9522292b32396",
+    "props_tree": null
+   }
+  }
+ ]
+}

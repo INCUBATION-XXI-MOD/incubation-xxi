@@ -1,0 +1,19 @@
+{
+ "schema": "xxi.world/1",
+ "world": "E00N1",
+ "name": "E00N1 dry E00 batch 1 wet night, s275 re-pin: 120 only",
+ "pack_suffix": "_e00n1_250",
+ "props_kit": "e00n1_noprops",
+ "note": "s275 re-pin 12-12: ONLY _C_120 (s250 look, clean walkcheck). _C_125 dropped (r5 towers over 10 walkable cells, s271 walkcheck; _C_125 comes from s274 instead, qa/sprint274/install274.py), _C_128 goes to s271 (wet + flicker, qa/sprint271/install271.py), _C_126 is installed already from E00N5 (s259). Original note: s250 E00 dry batch 1 (generaliser s251): _C_120 _C_126 _C_125 _C_128 get the wet-night chain look (deck over the hall rect, rain / dry / haze parameter set per mission, free key pylon, 1997 walls and props stay). New missions on top of the installed E00 pack; _C_104 and _C_110 stayed below the bar (second pass), see qa/sprint250/NOTES.md. props_kit is a placeholder: no props.",
+ "missions": [
+  {
+   "id": "_C_120",
+   "pack": "qa/sprint250/pack/p120w8",
+   "evidence": "s250 blind critic round 1 (qa/sprint250/critic/b1_2.jpg): new 5.6 / 5.5 / 5.5 (mean 5.53) vs today 4.8 / 4.9 / 4.8; lum start 41.7 group 42.1 p1 41.5 p2 42.3 vs today 44.8 / 43.7 / 47.2 / 44.9; param set haze",
+   "pins": {
+    "pack_tree": "637f0ce47d3dd735e753e6f96387422854ecc2f6",
+    "props_tree": null
+   }
+  }
+ ]
+}

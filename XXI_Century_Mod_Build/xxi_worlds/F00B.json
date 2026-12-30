@@ -1,0 +1,28 @@
+{
+ "schema": "xxi.world/1",
+ "world": "F00B",
+ "name": "F00B wet night (s248, not installed)",
+ "pack_suffix": "_f00b_248",
+ "props_kit": "f00b_noprops",
+ "note": "s248 F00B: _C_124 (Mokra noc wet night, 159 pattern: one deck over the whole ground floor [0..35 x 12..35] + [12..23 x 0..11], the 1997 raised hall, walls, ramps, columns and cyan strips stay, free key pylon, rain; no wall overlay). New mission on top of the installed F00 pack. _C_122 (pack p122w9b, critic 5.8 vs 5.1, deck/1997 boundary in the overview accepted by the supervisor 12-11 as second pass) is in this manifest too; its look is the north hall only (see qa/sprint248/NOTES.md). props_kit is a placeholder: no props.",
+ "missions": [
+  {
+   "id": "_C_122",
+   "pack": "qa/sprint248/pack/p122w9b",
+   "evidence": "s248 blind critic round 2 (art-critic sonnet, board248_F00r2_122.jpg): new 6.0 / 5.7 / 5.8 (start / p1 / p2) vs today 5.0 / 5.0 / 5.2 (round 1: 5.8 vs 5.7 tie); lum start 47.2 group 43.2 p1 47.2 p2 45.5 vs today 48.7 / 45.5 / 56.9 / 55.2; flags-off 0 px; accepted by the supervisor 12-11 as a second pass: the overview (zoom-out) shows the new deck patch of the north hall against the 1997 floor squares of the south",
+   "pins": {
+    "pack_tree": "85b091b32f54867120c4323b4b9d2ad04ff5ed0f",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_124",
+   "pack": "qa/sprint248/pack/p124w9b",
+   "evidence": "s248 blind critic round 2 (art-critic sonnet, board248_F00r2_124.jpg): new 6.0 / 6.0 / 5.8 (start / p1 / p2) vs today 4.8 / 4.8 / 4.8 (round 1: new 5.5 / 6.0 / 6.0 vs today 6.0 / 5.0 / 5.0); lum start 42.6 group 43.1 p1 43.2 p2 43.7 vs today 49.5 / 48.9 / 47.8 / 50.3",
+   "pins": {
+    "pack_tree": "c0c4e3a56b3c42e99dbcf8e2e9c43d8b2787fdaa",
+    "props_tree": null
+   }
+  }
+ ]
+}

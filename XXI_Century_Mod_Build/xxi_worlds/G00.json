@@ -1,0 +1,28 @@
+{
+ "schema": "xxi.world/1",
+ "world": "G00",
+ "name": "G00 wet night (DRAFT s194, not installed)",
+ "pack_suffix": "_g00_194",
+ "props_kit": "g00_noprops",
+ "note": "DRAFT s194: G00 (Level07 missions 58-60, 66, 67): only _C_167 and _C_158 (Mokra noc wet-night deck over the whole flat map, every 1997 prop / wall / building stays, free key pylon, wet streaked overlay on the 1997 building faces, rain, cold fog). _C_159 (blind critic below 5.5 after 2 rounds), _C_160 (void islands and 10-20 m terraces, no builder) and _C_166 (raised terraces, grade-only try 4.7 vs 4.7) are parked, see qa/sprint194/NOTES.md. Owner has not said yes yet. props_kit is a placeholder: no props, the missions carry no \"props\" entry.",
+ "missions": [
+  {
+   "id": "_C_167",
+   "pack": "qa/sprint194/pack/p167w9",
+   "evidence": "s194 G00 Mokra noc wet night (deck + wet wall overlay, w9); blind critic board r2 new 6 / 6 / 5 (start / p1 / p2) vs today 3 / 3 / 3 (same critic); lum <= today on start/group/p1/p2; flags-off 0 px; hash 7/7",
+   "pins": {
+    "pack_tree": "ad249364573abb32fff9dd9eac17b788f7aab3fe",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_158",
+   "pack": "qa/sprint194/pack/p158w9a",
+   "evidence": "s194 G00 Mokra noc wet night (deck over rows 0..16 + wet wall overlay, w9a); blind critic r1 new 6 / 6 / 6 vs today 3 / 4 / 3; lum <= today on start/group/p1/p2; flags-off 0 px; hash 7/7",
+   "pins": {
+    "pack_tree": "51ccf98564ff993cf0948f782044be374b0a8389",
+    "props_tree": null
+   }
+  }
+ ]
+}

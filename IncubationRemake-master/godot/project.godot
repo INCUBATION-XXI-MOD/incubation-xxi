@@ -1,0 +1,118 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Incubation - Remake"
+run/main_scene="res://game/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[debug]
+
+gdscript/warnings/untyped_declaration=2
+gdscript/warnings/unsafe_property_access=2
+gdscript/warnings/unsafe_method_access=2
+gdscript/warnings/unsafe_cast=2
+gdscript/warnings/unsafe_call_argument=2
+gdscript/warnings/unsafe_void_return=2
+gdscript/warnings/return_value_discarded=1
+gdscript/warnings/integer_division=0
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=480
+window/size/window_width_override=1280
+window/size/window_height_override=960
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+
+[shader_globals]
+
+fx_light_count={
+"type": "int",
+"value": 0
+}
+fx_lights={
+"type": "sampler2D",
+"value": ""
+}
+hd_form={
+"type": "float",
+"value": 0.0
+}
+shadow_strength={
+"type": "float",
+"value": 0.0
+}
+xxi_fx_pool_count={
+"type": "int",
+"value": 0
+}
+xxi_fx_pools={
+"type": "sampler2D",
+"value": ""
+}
+xxi_lamp_count={
+"type": "int",
+"value": 0
+}
+xxi_lamps={
+"type": "sampler2D",
+"value": ""
+}
+xxi_lightmap={
+"type": "sampler2D",
+"value": ""
+}
+xxi_lightmap_height={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+xxi_lightmap_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+xxi_haze_colour={
+"type": "vec3",
+"value": Vector3(0.012, 0.024, 0.045)
+}
+xxi_light={
+"type": "float",
+"value": 0.0
+}
+xxi_units={
+"type": "float",
+"value": 0.0
+}
+xxi_tone_fill={
+"type": "float",
+"value": 0.0
+}
+xxi_tone_fill_flat={
+"type": "float",
+"value": 0.0
+}
+xxi_tone_toe={
+"type": "vec2",
+"value": Vector2(0, 1)
+}

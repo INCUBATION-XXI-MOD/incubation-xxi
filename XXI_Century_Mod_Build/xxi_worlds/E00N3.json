@@ -1,0 +1,37 @@
+{
+ "schema": "xxi.world/1",
+ "world": "E00N3",
+ "name": "E00N3 dry E00 batch 3 wet night (s250, not installed)",
+ "pack_suffix": "_e00n3_250",
+ "props_kit": "e00n3_noprops",
+ "note": "s250 E00 dry batch 3 (generaliser s251): _C_109 _C_111 _C_108 get the wet-night chain look (deck over the hall rect, rain / haze parameter set per mission, free key pylon, 1997 walls and props stay). New missions on top of the installed E00 pack (independent of E00N1 / E00N2). _C_103 stayed below the bar (second pass). The critic notes landmark losses (109 hut, 111 turret post, 108 hazard barrier). props_kit is a placeholder: no props.",
+ "missions": [
+  {
+   "id": "_C_109",
+   "pack": "qa/sprint250/pack/p109w8",
+   "evidence": "s250 blind critic round 1 (art-critic sonnet, qa/sprint250/critic/b3_1.jpg): new 6.0 / 6.0 / 6.0 vs today 4.0 / 4.0 / 4.0; lum start 45.4 group 49.6 p1 44.0 p2 43.3 vs today 47.3 / 48.7 / 51.3 / 47.3 (group +0.9 = noise); param set dry",
+   "pins": {
+    "pack_tree": "feddabf75cfce0007d2948e4686b3b277e3f1a1a",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_111",
+   "pack": "qa/sprint250/pack/p111w8",
+   "evidence": "s250 blind critic round 2 after one fix pass (qa/sprint250/critic/b3r2_1.jpg): new 6.0 / 5.5 / 6.0 (mean 5.83) vs today 4.5 / 4.0 / 4.5; lum start 52.1 group 54.6 p1 50.7 p2 50.5 vs today 55.1 / 56.2 / 53.3 / 54.4; param set rain (critic: units washed lavender on grey floor)",
+   "pins": {
+    "pack_tree": "a5460cbfb1b9d5d88de82e075542d87fe05e10cc",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_108",
+   "pack": "qa/sprint250/pack/p108w8",
+   "evidence": "s250 blind critic round 1 (qa/sprint250/critic/b3_2.jpg): new 5.5 / 6.0 / 5.5 (mean 5.67) vs today 4.5 / 4.0 / 4.5; lum start 39.4 group 40.1 p1 38.0 p2 39.4 vs today 39.8 / 38.7 / 40.6 / 41.6 (group +1.4); param set rain",
+   "pins": {
+    "pack_tree": "91d1743a0a389e7607a57c3ec950d12621fb0051",
+    "props_tree": null
+   }
+  }
+ ]
+}

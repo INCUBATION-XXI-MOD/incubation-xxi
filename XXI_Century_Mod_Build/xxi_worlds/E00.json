@@ -1,0 +1,28 @@
+{
+ "schema": "xxi.world/1",
+ "world": "E00",
+ "name": "E00 slab darkening (DRAFT s191, not installed)",
+ "pack_suffix": "_e00_191",
+ "props_kit": "e00_noprops",
+ "note": "DRAFT s191: only the cream slab darkening of _C_112 and _C_113 (E00; restyle overlay, dark_k 0.45 on nodes L075/L077/L078/L080, no windows). _C_150/_C_151 (E00 wet night) are already installed in the scenery layer (s157), not repeated here. Owner has not said yes yet. props_kit is a placeholder: no props, the missions carry no \"props\" entry.",
+ "missions": [
+  {
+   "id": "_C_112",
+   "pack": "qa/sprint190/pack/e00k",
+   "evidence": "s190 E00 keepers v2 (slab darkening only); blind critic r2 keepers 6/6.5/6/6 vs today 5.5/6/6.5/5.5; lum <= today on every frame; flags-off 0 px; hash 7/7",
+   "pins": {
+    "pack_tree": "f6f32251c77e2601a3c2ef11966524a4580202e0",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_113",
+   "pack": "qa/sprint190/pack/e00k",
+   "evidence": "s190 E00 keepers v2 (slab darkening only); blind critic r2 (see _C_112); lum <= today; flags-off 0 px; hash 7/7",
+   "pins": {
+    "pack_tree": "f6f32251c77e2601a3c2ef11966524a4580202e0",
+    "props_tree": null
+   }
+  }
+ ]
+}

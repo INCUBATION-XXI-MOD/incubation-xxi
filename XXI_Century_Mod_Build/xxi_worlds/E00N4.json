@@ -1,0 +1,19 @@
+{
+ "schema": "xxi.world/1",
+ "world": "E00N4",
+ "name": "E00N4 rain E00 second pass (s255, not installed)",
+ "pack_suffix": "_e00n4_255",
+ "props_kit": "e00n4_noprops",
+ "note": "s255 second pass of the E00 rejects: _C_104 with keep_fams L043 L042 L111 (parapet walls and the olive gate door of the 1997 level stay standing) and a green accent. 110 119 131 103 126 lost the blind A/B to the installed look after their one fix pass and keep the installed look. props_kit is a placeholder: no props.",
+ "missions": [
+  {
+   "id": "_C_104",
+   "pack": "qa/sprint255e/pack/p104w8x",
+   "evidence": "s255 blind critic (art-critic, qa/sprint255e/critic/b255_104.jpg, key_104.txt): new 5.5 / 5.5 / 5.5 vs today 4.5 / 5.0 / 4.5; lum start 41.6 group 41.6 p1 44.8 p2 41.9 vs today 41.9 / 42.3 / 46.8 / 42.1; param set rain",
+   "pins": {
+    "pack_tree": "2fff0a9495f4754c6d2bf0e3e6c6ca21b0a194b4",
+    "props_tree": null
+   }
+  }
+ ]
+}

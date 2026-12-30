@@ -1,0 +1,37 @@
+{
+ "schema": "xxi.world/1",
+ "world": "H00C",
+ "name": "H00C dark + slim dawn jungle ruin (s253, not installed, BELOW the 5.5 bar)",
+ "pack_suffix": "_h00c_253",
+ "props_kit": "h00b_noprops",
+ "note": "s253 H00C: _C_170, _C_176, _C_178, the luminance-retuned (every view <= installed _C_168, start L <= 53) and size-cut packs (WebP textures, quantised meshes, fern strips 4 segments). Blind critic round 2: 178 4.75, 176 5.25, 170 4.75 (today 4.4, 3.6, 3.9): beats today but BELOW 5.5, so by rule it is NOT a candidate; H00B (bright version, 5.5-5.6) is the alternative. See qa/sprint253/NOTES.md.",
+ "missions": [
+  {
+   "id": "_C_178",
+   "pack": "qa/sprint253/pack/p174t178",
+   "evidence": "round 2 (boardE_h00b.jpg) new 4.75 vs today 4.4; start L 43.6 (168: 53.0)",
+   "pins": {
+    "pack_tree": "fc4d89df5e64c9d8d865914d2e920912afd8aa33",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_176",
+   "pack": "qa/sprint253/pack/p174t176",
+   "evidence": "round 2 new 5.25 vs today 3.6; start L 44.3",
+   "pins": {
+    "pack_tree": "d83d851cb7a071f20f89706857f231271cab2fa5",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_170",
+   "pack": "qa/sprint253/pack/p174t170",
+   "evidence": "round 2 new 4.75 vs today 3.9; start L 45.4",
+   "pins": {
+    "pack_tree": "be544e99064ad7b8aeed6b3d6542c412db561999",
+    "props_tree": null
+   }
+  }
+ ]
+}

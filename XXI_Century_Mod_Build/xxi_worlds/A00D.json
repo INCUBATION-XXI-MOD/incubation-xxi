@@ -1,0 +1,40 @@
+{
+ "schema": "xxi.world/1",
+ "world": "A00D",
+ "name": "SZRON darker pass (patch of A00, s197 + s198)",
+ "pack_suffix": "_a00d_197",
+ "props_kit": "a00d_noprops",
+ "note": "s197/s198 PATCH of the installed A00: _C_129, _C_130 and _C_148 re-lit darker (warm floor pools and exposure down to the A00 house range, blockout.json numbers only; snow, props and geometry unchanged). All three missions are REPLACED in the pack; their props rows (installed by A00) stay. props_kit is a placeholder: the patch writes no props. Owner has not said yes yet.",
+ "missions": [
+  {
+   "id": "_C_129",
+   "replace": true,
+   "pack": "qa/sprint197/pack/dk129d",
+   "evidence": "s197 darker pass (qa/sprint197/NOTES.md): blind critic r2 new 6/6/4 vs today 6/5/3; frame lum 76/73/63/70 vs 88/88/66/73",
+   "pins": {
+    "pack_tree": "75defacc546b0bc19e9c4bd9120d875d8a0c0e32",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_130",
+   "replace": true,
+   "pack": "qa/sprint197/pack/dk130d",
+   "evidence": "s197 darker pass (qa/sprint197/NOTES.md): blind critic r2 new 6/6/5 vs today 6/6/5, darker; frame lum 78/75/60/71 vs 89/92/64/83",
+   "pins": {
+    "pack_tree": "ba3ae214c106111a240dccd7412f631d81650540",
+    "props_tree": null
+   }
+  },
+  {
+   "id": "_C_148",
+   "replace": true,
+   "pack": "qa/sprint198/pack/dk148d",
+   "evidence": "s198 darker pass (qa/sprint198/NOTES.md): blind critic r1 new 6.5/6.5/6 vs today 5/6/5.5; frame lum start/group 72/74 vs 80/87; flags-off 0 px, hash 7/7, frame time +0.02 ms",
+   "pins": {
+    "pack_tree": "1e1e42d9398f778f8df3abfcedd8f99ad6977a5c",
+    "props_tree": null
+   }
+  }
+ ]
+}
