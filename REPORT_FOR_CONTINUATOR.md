@@ -2,7 +2,7 @@
 
 As of 30 December 2026. Work on this project has ended because the result did not meet its
 owner's expectations. This report says what works, what does not, and where to start if you
-want to do it better. Polish version: `RAPORT_DLA_KONTYNUATORA.md`.
+want to do it better.
 
 ## In short
 - Goal: bring the look and sound of *Incubation* (1997) up to date. Rules, numbers, enemy AI and missions stay as they were.

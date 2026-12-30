@@ -101,13 +101,6 @@ wanted. The project is open for anyone to continue. We cannot promise answers to
 requests, so a fork is the safest way to carry on. Start with
 [REPORT_FOR_CONTINUATOR.md](REPORT_FOR_CONTINUATOR.md).
 
-## Po polsku
-
-Nieoficjalna, niedokończona przeróbka gry *Incubation* z 1997 roku na silniku Godot 4. Pobierz,
-sprawdź, zgłoś błąd albo zrób to lepiej niż my. Potrzebujesz własnej, legalnej kopii gry. Zrzuty
-ekranu pochodzą z pełnej wersji testowej; jej nowych modeli, tekstur i dźwięku nie ma w tym
-repozytorium. Zacznij od pliku [RAPORT_DLA_KONTYNUATORA.md](RAPORT_DLA_KONTYNUATORA.md).
-
 ## Credits and legal
 
 Built on [Incubation Remake](https://github.com/n0madic/IncubationRemake) by n0madic, which has

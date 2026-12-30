@@ -4620,20 +4620,15 @@
    "size": 1797,
    "sha256": "4ae6333213a094400e4ff6fb402855a6bcda24ddf13b5447fc175885f63f1ff9"
   },
-  "RAPORT_DLA_KONTYNUATORA.md": {
-   "provenance": "written for this repository (MIT)",
-   "size": 5539,
-   "sha256": "57a7089a5e79fb741260c63ad032eb6a692d39b101a6744be28aafa3302b4b57"
-  },
   "README.md": {
    "provenance": "written for this repository (MIT)",
-   "size": 5873,
-   "sha256": "c377eab7b2695f1238bdad1a6bbea620b09deb228888e2524fe258991a3a1e48"
+   "size": 5470,
+   "sha256": "4c0f8f1c2cece14f957558b43ee991ee337c924628c30c903bb72cc697ca4237"
   },
   "REPORT_FOR_CONTINUATOR.md": {
    "provenance": "written for this repository (MIT)",
-   "size": 5341,
-   "sha256": "6e80fe0c2caf779b206653a7ff25dc35b8cf367dc35e7122c2ccddfa6cba049e"
+   "size": 5295,
+   "sha256": "34a1fbdd9170c28b241a19e3957b4a690e2ff16020847b4e4098e16075d9d280"
   },
   "XXI_Century_Mod_Build/audio_xxi.py": {
    "provenance": "XXI addition (MIT)",
@@ -4672,8 +4667,8 @@
   },
   "XXI_Century_Mod_Build/release_public/build_github.py": {
    "provenance": "XXI addition (MIT)",
-   "size": 5443,
-   "sha256": "54b4f615858cef3fc7686065653c8e41af47ad003b048dc891863acc0db304f2"
+   "size": 5494,
+   "sha256": "028eeca590605090c7534efe9b142d5d5f1399bc811a59625f2449637fd850ab"
   },
   "XXI_Century_Mod_Build/texture_xxi.py": {
    "provenance": "XXI addition (MIT)",
@@ -4817,8 +4812,8 @@
   },
   "XXI_Century_Mod_Build/xxi_runtime/live/xxi_video/PROVENANCE.md": {
    "provenance": "AI: Higgsfield (Nano Banana 3, Happy Wan) from XXI renders and text only (CC BY 4.0)",
-   "size": 1958,
-   "sha256": "8d8e8e0f17b94e2dd31fb05cedf08fb809d4a38605b40483c9d7b451f8118417"
+   "size": 2164,
+   "sha256": "dabe536b81f633abb92b11bbec39de5acc1e9cb258bd656beccc83828f1a5f10"
   },
   "XXI_Century_Mod_Build/xxi_world_install.py": {
    "provenance": "XXI addition (MIT)",

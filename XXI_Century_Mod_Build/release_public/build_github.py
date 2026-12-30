@@ -80,8 +80,9 @@ def main() -> int:
         add(path, f"{BUILD}/xxi_worlds/{path.name}", XXI)
     videos = f"{BUILD}/xxi_runtime/live/xxi_video"
     for path in sorted((HERE / "package/cutscenes").iterdir()):
-        if path.suffix == ".ogv" or path.name == "PROVENANCE.md":
+        if path.suffix == ".ogv":
             add(path, f"{videos}/{path.name}", VIDEO)
+    add(HERE / "github/cutscenes/PROVENANCE.md", f"{videos}/PROVENANCE.md", VIDEO)
     for path in sorted((HERE / "github").glob("*.md")):
         add(path, path.name, DOC)
     for path in sorted((HERE / "github/images").glob("*.jpg")):
